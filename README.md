@@ -1,6 +1,6 @@
 ## Deploying OpenClaw on Azure VM (Free Setup) Using Ollama
 
-This guide walks through how I installed OpenClaw on a Microsoft Azure Virtual Machine using the Azure free trial ($200 credit) and connected it to a local LLM using Ollama.
+This guide walks through how I deployed OpenClaw on a Microsoft Azure Virtual Machine using the Azure free trial ($200 credit) and connected it to a local LLM using Ollama.
 
 The goal of this lab was simple:
 
